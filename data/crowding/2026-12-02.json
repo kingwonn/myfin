@@ -1,0 +1,333 @@
+{
+ "date": "2026-12-02",
+ "version": "v0.1",
+ "coverage": "US-listed only",
+ "thresholds": {
+  "veto": 85,
+  "elevated": 70
+ },
+ "results": [
+  {
+   "symbol": "CEG",
+   "name": "星座能源 Constellation Energy",
+   "tier": 1,
+   "chain": "compute-chain",
+   "score": 60.0,
+   "label": "常态",
+   "signals": {
+    "turnover": 69.6,
+    "vol": 89.0,
+    "ext200": 56.4,
+    "ret60": 24.9
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "APH",
+   "name": "安费诺 Amphenol",
+   "tier": 2,
+   "chain": "compute-chain",
+   "score": 59.4,
+   "label": "常态",
+   "signals": {
+    "turnover": 76.4,
+    "vol": 99.6,
+    "ext200": 30.7,
+    "ret60": 30.8
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "TSLA",
+   "name": "特斯拉 Tesla (Optimus)",
+   "tier": 2,
+   "chain": "physical-ai",
+   "score": 59.4,
+   "label": "常态",
+   "signals": {
+    "turnover": 6.4,
+    "vol": 89.6,
+    "ext200": 68.3,
+    "ret60": 73.3
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "COHR",
+   "name": "Coherent",
+   "tier": 1,
+   "chain": "compute-chain",
+   "score": 56.1,
+   "label": "常态",
+   "signals": {
+    "turnover": 87.6,
+    "vol": 99.6,
+    "ext200": 10.6,
+    "ret60": 26.7
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "AVGO",
+   "name": "博通 Broadcom",
+   "tier": 1,
+   "chain": "compute-chain",
+   "score": 54.5,
+   "label": "常态",
+   "signals": {
+    "turnover": 86.7,
+    "vol": 94.4,
+    "ext200": 8.6,
+    "ret60": 28.1
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "TSM",
+   "name": "台积电 TSMC",
+   "tier": 1,
+   "chain": "compute-chain",
+   "score": 52.2,
+   "label": "常态",
+   "signals": {
+    "turnover": 98.6,
+    "vol": 99.6,
+    "ext200": 3.3,
+    "ret60": 7.5
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "tier": 3,
+   "chain": "compute-chain",
+   "score": 52.0,
+   "label": "常态",
+   "signals": {
+    "turnover": 85.1,
+    "vol": 99.6,
+    "ext200": 8.9,
+    "ret60": 14.5
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "FN",
+   "name": "Fabrinet",
+   "tier": 2,
+   "chain": "compute-chain",
+   "score": 51.5,
+   "label": "常态",
+   "signals": {
+    "turnover": 75.6,
+    "vol": 98.5,
+    "ext200": 8.3,
+    "ret60": 23.8
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "NVDA",
+   "name": "英伟达 NVIDIA",
+   "tier": 2,
+   "chain": "compute-chain",
+   "score": 50.5,
+   "label": "常态",
+   "signals": {
+    "turnover": 99.6,
+    "vol": 99.6,
+    "ext200": 1.7,
+    "ret60": 1.1
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "GEV",
+   "name": "GE Vernova",
+   "tier": 1,
+   "chain": "compute-chain",
+   "score": 48.5,
+   "label": "常态",
+   "signals": {
+    "turnover": 95.0,
+    "vol": 86.7,
+    "ext200": 5.0,
+    "ret60": 7.5
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "ETN",
+   "name": "伊顿 Eaton",
+   "tier": 1,
+   "chain": "compute-chain",
+   "score": 48.4,
+   "label": "常态",
+   "signals": {
+    "turnover": 80.3,
+    "vol": 98.5,
+    "ext200": 5.0,
+    "ret60": 9.7
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "MRVL",
+   "name": "迈威尔 Marvell",
+   "tier": 2,
+   "chain": "compute-chain",
+   "score": 47.5,
+   "label": "常态",
+   "signals": {
+    "turnover": 76.0,
+    "vol": 95.2,
+    "ext200": 3.6,
+    "ret60": 15.2
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "CRWV",
+   "name": "CoreWeave",
+   "tier": 2,
+   "chain": "compute-chain",
+   "score": 47.3,
+   "label": "常态",
+   "signals": {
+    "turnover": 80.7,
+    "vol": 94.8,
+    "ext200": 10.3,
+    "ret60": 3.3
+   },
+   "mcap_used": true,
+   "bars": 423
+  },
+  {
+   "symbol": "ALAB",
+   "name": "阿斯特拉实验室 Astera Labs",
+   "tier": 2,
+   "chain": "compute-chain",
+   "score": 47.2,
+   "label": "常态",
+   "signals": {
+    "turnover": 70.6,
+    "vol": 99.6,
+    "ext200": 4.3,
+    "ret60": 14.3
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "MU",
+   "name": "美光 Micron",
+   "tier": 2,
+   "chain": "compute-chain",
+   "score": 46.8,
+   "label": "常态",
+   "signals": {
+    "turnover": 79.5,
+    "vol": 99.6,
+    "ext200": 3.6,
+    "ret60": 4.5
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "VRT",
+   "name": "维谛技术 Vertiv",
+   "tier": 1,
+   "chain": "compute-chain",
+   "score": 43.2,
+   "label": "常态",
+   "signals": {
+    "turnover": 65.8,
+    "vol": 93.8,
+    "ext200": 5.0,
+    "ret60": 8.4
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "tier": 2,
+   "chain": "compute-chain",
+   "score": 42.5,
+   "label": "常态",
+   "signals": {
+    "turnover": 77.4,
+    "vol": 90.2,
+    "ext200": 2.3,
+    "ret60": 0.2
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "LITE",
+   "name": "Lumentum",
+   "tier": 1,
+   "chain": "compute-chain",
+   "score": 41.3,
+   "label": "常态",
+   "signals": {
+    "turnover": 59.6,
+    "vol": 98.8,
+    "ext200": 4.0,
+    "ret60": 2.9
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "OKLO",
+   "name": "Oklo",
+   "tier": 3,
+   "chain": "compute-chain",
+   "score": 23.5,
+   "label": "常态",
+   "signals": {
+    "turnover": 0.4,
+    "vol": 81.3,
+    "ext200": 6.3,
+    "ret60": 5.9
+   },
+   "mcap_used": true,
+   "bars": 502
+  },
+  {
+   "symbol": "HSAI",
+   "name": "禾赛科技 Hesai",
+   "tier": 2,
+   "chain": "physical-ai",
+   "score": 21.1,
+   "label": "常态",
+   "signals": {
+    "turnover": 4.1,
+    "vol": 58.5,
+    "ext200": 14.9,
+    "ret60": 7.0
+   },
+   "mcap_used": true,
+   "bars": 502
+  }
+ ],
+ "failed": [],
+ "note": "score = 自身2年历史分位的等权合成；>=85 候选池一票否决。缺持仓重叠/做空比例维度（付费数据缺口）。"
+}
