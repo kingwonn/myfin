@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "version": "v0.1",
  "coverage": "US-listed only",
  "thresholds": {
@@ -15,7 +15,7 @@
    "score": 60.0,
    "label": "常态",
    "signals": {
-    "turnover": 63.9,
+    "turnover": 64.1,
     "vol": 85.2,
     "ext200": 58.6,
     "ret60": 32.2
@@ -44,13 +44,13 @@
    "name": "安费诺 Amphenol",
    "tier": 2,
    "chain": "compute-chain",
-   "score": 57.5,
+   "score": 57.7,
    "label": "常态",
    "signals": {
-    "turnover": 75.7,
+    "turnover": 76.6,
     "vol": 97.5,
     "ext200": 27.2,
-    "ret60": 29.7
+    "ret60": 29.5
    },
    "mcap_used": true,
    "bars": 501
@@ -60,10 +60,10 @@
    "name": "Coherent",
    "tier": 1,
    "chain": "compute-chain",
-   "score": 56.5,
+   "score": 56.6,
    "label": "常态",
    "signals": {
-    "turnover": 87.6,
+    "turnover": 88.2,
     "vol": 99.0,
     "ext200": 11.9,
     "ret60": 27.4
@@ -76,10 +76,10 @@
    "name": "博通 Broadcom",
    "tier": 1,
    "chain": "compute-chain",
-   "score": 56.3,
+   "score": 56.4,
    "label": "常态",
    "signals": {
-    "turnover": 87.1,
+    "turnover": 87.6,
     "vol": 94.2,
     "ext200": 10.9,
     "ret60": 32.9
@@ -95,7 +95,7 @@
    "score": 52.8,
    "label": "常态",
    "signals": {
-    "turnover": 84.4,
+    "turnover": 84.6,
     "vol": 99.4,
     "ext200": 9.6,
     "ret60": 17.7
@@ -124,10 +124,10 @@
    "name": "Fabrinet",
    "tier": 2,
    "chain": "compute-chain",
-   "score": 52.2,
+   "score": 52.3,
    "label": "常态",
    "signals": {
-    "turnover": 73.9,
+    "turnover": 74.3,
     "vol": 98.3,
     "ext200": 11.3,
     "ret60": 25.2
@@ -175,10 +175,10 @@
    "score": 49.3,
    "label": "常态",
    "signals": {
-    "turnover": 93.6,
+    "turnover": 93.8,
     "vol": 81.9,
     "ext200": 7.3,
-    "ret60": 14.5
+    "ret60": 14.3
    },
    "mcap_used": true,
    "bars": 501
@@ -236,10 +236,10 @@
    "name": "伊顿 Eaton",
    "tier": 1,
    "chain": "compute-chain",
-   "score": 46.3,
+   "score": 46.6,
    "label": "常态",
    "signals": {
-    "turnover": 73.9,
+    "turnover": 74.9,
     "vol": 92.5,
     "ext200": 5.6,
     "ret60": 13.2
@@ -252,10 +252,10 @@
    "name": "Nebius",
    "tier": 2,
    "chain": "compute-chain",
-   "score": 44.1,
+   "score": 44.2,
    "label": "常态",
    "signals": {
-    "turnover": 77.6,
+    "turnover": 78.0,
     "vol": 92.7,
     "ext200": 4.0,
     "ret60": 2.3
@@ -268,10 +268,10 @@
    "name": "维谛技术 Vertiv",
    "tier": 1,
    "chain": "compute-chain",
-   "score": 44.0,
+   "score": 44.1,
    "label": "常态",
    "signals": {
-    "turnover": 61.2,
+    "turnover": 61.4,
     "vol": 88.4,
     "ext200": 7.6,
     "ret60": 18.8
