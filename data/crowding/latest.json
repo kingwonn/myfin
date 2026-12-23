@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "version": "v0.1",
  "coverage": "US-listed only",
  "thresholds": {
@@ -12,16 +12,16 @@
    "name": "星座能源 Constellation Energy",
    "tier": 1,
    "chain": "compute-chain",
-   "score": 71.5,
+   "score": 71.6,
    "label": "偏高",
    "signals": {
-    "turnover": 71.1,
+    "turnover": 71.3,
     "vol": 73.1,
     "ext200": 76.4,
     "ret60": 65.5
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "AVGO",
@@ -37,7 +37,7 @@
     "ret60": 58.0
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "TSLA",
@@ -53,7 +53,7 @@
     "ret60": 56.8
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "APH",
@@ -69,7 +69,7 @@
     "ret60": 11.8
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "COHR",
@@ -85,7 +85,7 @@
     "ret60": 30.9
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "NVDA",
@@ -101,7 +101,7 @@
     "ret60": 2.3
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "FN",
@@ -117,7 +117,7 @@
     "ret60": 27.7
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "MU",
@@ -133,7 +133,7 @@
     "ret60": 6.1
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "TSM",
@@ -149,7 +149,7 @@
     "ret60": 5.2
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "GEV",
@@ -165,7 +165,7 @@
     "ret60": 12.7
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "ALAB",
@@ -181,7 +181,7 @@
     "ret60": 8.0
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "BE",
@@ -191,13 +191,13 @@
    "score": 45.1,
    "label": "常态",
    "signals": {
-    "turnover": 74.2,
+    "turnover": 74.4,
     "vol": 88.3,
     "ext200": 9.6,
     "ret60": 8.2
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "HSAI",
@@ -213,7 +213,7 @@
     "ret60": 64.1
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "MRVL",
@@ -229,7 +229,7 @@
     "ret60": 13.6
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "CRWV",
@@ -245,7 +245,7 @@
     "ret60": 16.0
    },
    "mcap_used": true,
-   "bars": 436
+   "bars": 437
   },
   {
    "symbol": "NBIS",
@@ -261,7 +261,7 @@
     "ret60": 1.4
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "LITE",
@@ -277,7 +277,7 @@
     "ret60": 11.4
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "ETN",
@@ -293,7 +293,7 @@
     "ret60": 3.6
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "VRT",
@@ -309,7 +309,7 @@
     "ret60": 15.9
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   },
   {
    "symbol": "OKLO",
@@ -325,7 +325,7 @@
     "ret60": 14.5
    },
    "mcap_used": true,
-   "bars": 500
+   "bars": 501
   }
  ],
  "failed": [],
