@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "version": "v0.1",
  "coverage": "US-listed only",
  "thresholds": {
@@ -8,49 +8,49 @@
  },
  "results": [
   {
-   "symbol": "CEG",
-   "name": "星座能源 Constellation Energy",
+   "symbol": "AVGO",
+   "name": "博通 Broadcom",
    "tier": 1,
    "chain": "compute-chain",
-   "score": 67.5,
-   "label": "常态",
+   "score": 70.0,
+   "label": "偏高",
    "signals": {
-    "turnover": 66.9,
-    "vol": 60.8,
-    "ext200": 76.1,
-    "ret60": 66.4
+    "turnover": 91.5,
+    "vol": 76.0,
+    "ext200": 55.5,
+    "ret60": 56.8
    },
    "mcap_used": true,
    "bars": 501
   },
   {
-   "symbol": "AVGO",
-   "name": "博通 Broadcom",
+   "symbol": "CEG",
+   "name": "星座能源 Constellation Energy",
    "tier": 1,
    "chain": "compute-chain",
-   "score": 67.3,
+   "score": 65.4,
    "label": "常态",
    "signals": {
-    "turnover": 91.7,
-    "vol": 76.7,
-    "ext200": 45.2,
-    "ret60": 55.5
+    "turnover": 64.4,
+    "vol": 55.6,
+    "ext200": 77.1,
+    "ret60": 64.5
    },
    "mcap_used": true,
-   "bars": 502
+   "bars": 501
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉 Tesla (Optimus)",
    "tier": 2,
    "chain": "physical-ai",
-   "score": 49.5,
+   "score": 50.9,
    "label": "常态",
    "signals": {
-    "turnover": 8.7,
+    "turnover": 7.7,
     "vol": 65.2,
-    "ext200": 59.5,
-    "ret60": 64.8
+    "ext200": 62.8,
+    "ret60": 68.0
    },
    "mcap_used": true,
    "bars": 501
@@ -60,29 +60,13 @@
    "name": "Coherent",
    "tier": 1,
    "chain": "compute-chain",
-   "score": 48.4,
+   "score": 48.5,
    "label": "常态",
    "signals": {
-    "turnover": 71.1,
-    "vol": 84.6,
-    "ext200": 12.0,
-    "ret60": 25.9
-   },
-   "mcap_used": true,
-   "bars": 501
-  },
-  {
-   "symbol": "FN",
-   "name": "Fabrinet",
-   "tier": 2,
-   "chain": "compute-chain",
-   "score": 46.2,
-   "label": "常态",
-   "signals": {
-    "turnover": 55.1,
-    "vol": 91.0,
-    "ext200": 13.6,
-    "ret60": 25.2
+    "turnover": 71.7,
+    "vol": 81.2,
+    "ext200": 14.6,
+    "ret60": 26.6
    },
    "mcap_used": true,
    "bars": 501
@@ -92,13 +76,13 @@
    "name": "英伟达 NVIDIA",
    "tier": 2,
    "chain": "compute-chain",
-   "score": 45.9,
+   "score": 45.2,
    "label": "常态",
    "signals": {
-    "turnover": 91.9,
+    "turnover": 87.1,
     "vol": 87.3,
-    "ext200": 3.0,
-    "ret60": 1.4
+    "ext200": 4.3,
+    "ret60": 2.3
    },
    "mcap_used": true,
    "bars": 501
@@ -108,13 +92,13 @@
    "name": "禾赛科技 Hesai",
    "tier": 2,
    "chain": "physical-ai",
-   "score": 44.8,
+   "score": 45.1,
    "label": "常态",
    "signals": {
-    "turnover": 6.9,
-    "vol": 34.8,
-    "ext200": 68.4,
-    "ret60": 69.1
+    "turnover": 8.3,
+    "vol": 40.8,
+    "ext200": 65.1,
+    "ret60": 66.4
    },
    "mcap_used": true,
    "bars": 501
@@ -124,29 +108,29 @@
    "name": "安费诺 Amphenol",
    "tier": 2,
    "chain": "compute-chain",
-   "score": 44.5,
+   "score": 44.0,
    "label": "常态",
    "signals": {
-    "turnover": 77.1,
-    "vol": 78.8,
-    "ext200": 14.3,
-    "ret60": 8.0
+    "turnover": 74.8,
+    "vol": 76.0,
+    "ext200": 15.9,
+    "ret60": 9.3
    },
    "mcap_used": true,
    "bars": 501
   },
   {
-   "symbol": "MU",
-   "name": "美光 Micron",
+   "symbol": "FN",
+   "name": "Fabrinet",
    "tier": 2,
    "chain": "compute-chain",
-   "score": 44.0,
+   "score": 43.5,
    "label": "常态",
    "signals": {
-    "turnover": 84.6,
-    "vol": 78.1,
-    "ext200": 7.6,
-    "ret60": 5.9
+    "turnover": 53.6,
+    "vol": 81.2,
+    "ext200": 15.3,
+    "ret60": 23.9
    },
    "mcap_used": true,
    "bars": 501
@@ -156,29 +140,29 @@
    "name": "GE Vernova",
    "tier": 1,
    "chain": "compute-chain",
-   "score": 43.4,
+   "score": 43.2,
    "label": "常态",
    "signals": {
-    "turnover": 80.2,
-    "vol": 75.6,
-    "ext200": 8.0,
-    "ret60": 9.8
+    "turnover": 79.0,
+    "vol": 73.3,
+    "ext200": 9.6,
+    "ret60": 11.1
    },
    "mcap_used": true,
    "bars": 501
   },
   {
-   "symbol": "BE",
-   "name": "Bloom Energy",
-   "tier": 3,
+   "symbol": "MU",
+   "name": "美光 Micron",
+   "tier": 2,
    "chain": "compute-chain",
-   "score": 40.3,
+   "score": 42.9,
    "label": "常态",
    "signals": {
-    "turnover": 70.9,
-    "vol": 66.2,
-    "ext200": 9.0,
-    "ret60": 15.0
+    "turnover": 84.4,
+    "vol": 74.8,
+    "ext200": 7.0,
+    "ret60": 5.2
    },
    "mcap_used": true,
    "bars": 501
@@ -188,13 +172,29 @@
    "name": "台积电 TSMC",
    "tier": 1,
    "chain": "compute-chain",
-   "score": 40.0,
+   "score": 39.0,
    "label": "常态",
    "signals": {
-    "turnover": 71.7,
+    "turnover": 67.2,
     "vol": 81.0,
-    "ext200": 3.7,
+    "ext200": 4.0,
     "ret60": 3.6
+   },
+   "mcap_used": true,
+   "bars": 501
+  },
+  {
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "tier": 3,
+   "chain": "compute-chain",
+   "score": 38.7,
+   "label": "常态",
+   "signals": {
+    "turnover": 70.9,
+    "vol": 62.7,
+    "ext200": 12.0,
+    "ret60": 9.3
    },
    "mcap_used": true,
    "bars": 501
@@ -204,29 +204,13 @@
    "name": "迈威尔 Marvell",
    "tier": 2,
    "chain": "compute-chain",
-   "score": 39.5,
+   "score": 36.5,
    "label": "常态",
    "signals": {
-    "turnover": 70.1,
-    "vol": 67.9,
-    "ext200": 7.6,
-    "ret60": 12.5
-   },
-   "mcap_used": true,
-   "bars": 501
-  },
-  {
-   "symbol": "ALAB",
-   "name": "阿斯特拉实验室 Astera Labs",
-   "tier": 2,
-   "chain": "compute-chain",
-   "score": 37.2,
-   "label": "常态",
-   "signals": {
-    "turnover": 55.3,
-    "vol": 78.3,
-    "ext200": 9.0,
-    "ret60": 6.1
+    "turnover": 68.2,
+    "vol": 57.7,
+    "ext200": 8.6,
+    "ret60": 11.6
    },
    "mcap_used": true,
    "bars": 501
@@ -236,29 +220,29 @@
    "name": "CoreWeave",
    "tier": 2,
    "chain": "compute-chain",
-   "score": 34.2,
+   "score": 34.5,
    "label": "常态",
    "signals": {
-    "turnover": 39.7,
-    "vol": 69.1,
-    "ext200": 14.3,
-    "ret60": 13.8
+    "turnover": 39.1,
+    "vol": 61.2,
+    "ext200": 19.2,
+    "ret60": 18.3
    },
    "mcap_used": true,
-   "bars": 438
+   "bars": 439
   },
   {
-   "symbol": "NBIS",
-   "name": "Nebius",
+   "symbol": "ALAB",
+   "name": "阿斯特拉实验室 Astera Labs",
    "tier": 2,
    "chain": "compute-chain",
-   "score": 33.9,
+   "score": 33.2,
    "label": "常态",
    "signals": {
-    "turnover": 62.4,
-    "vol": 69.2,
-    "ext200": 3.0,
-    "ret60": 1.1
+    "turnover": 49.9,
+    "vol": 65.2,
+    "ext200": 12.0,
+    "ret60": 5.7
    },
    "mcap_used": true,
    "bars": 501
@@ -268,29 +252,29 @@
    "name": "伊顿 Eaton",
    "tier": 1,
    "chain": "compute-chain",
-   "score": 32.7,
+   "score": 31.9,
    "label": "常态",
    "signals": {
-    "turnover": 45.7,
-    "vol": 76.9,
-    "ext200": 4.7,
-    "ret60": 3.6
+    "turnover": 41.2,
+    "vol": 74.6,
+    "ext200": 7.3,
+    "ret60": 4.5
    },
    "mcap_used": true,
    "bars": 501
   },
   {
-   "symbol": "LITE",
-   "name": "Lumentum",
-   "tier": 1,
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "tier": 2,
    "chain": "compute-chain",
-   "score": 31.2,
+   "score": 31.8,
    "label": "常态",
    "signals": {
-    "turnover": 55.7,
-    "vol": 50.6,
-    "ext200": 9.6,
-    "ret60": 9.1
+    "turnover": 59.7,
+    "vol": 61.7,
+    "ext200": 4.3,
+    "ret60": 1.4
    },
    "mcap_used": true,
    "bars": 501
@@ -300,13 +284,29 @@
    "name": "维谛技术 Vertiv",
    "tier": 1,
    "chain": "compute-chain",
-   "score": 29.0,
+   "score": 28.8,
    "label": "常态",
    "signals": {
-    "turnover": 29.3,
-    "vol": 69.6,
-    "ext200": 4.7,
-    "ret60": 12.5
+    "turnover": 28.3,
+    "vol": 66.5,
+    "ext200": 6.6,
+    "ret60": 13.9
+   },
+   "mcap_used": true,
+   "bars": 501
+  },
+  {
+   "symbol": "LITE",
+   "name": "Lumentum",
+   "tier": 1,
+   "chain": "compute-chain",
+   "score": 27.6,
+   "label": "常态",
+   "signals": {
+    "turnover": 54.5,
+    "vol": 38.1,
+    "ext200": 10.0,
+    "ret60": 8.0
    },
    "mcap_used": true,
    "bars": 501
@@ -316,13 +316,13 @@
    "name": "Oklo",
    "tier": 3,
    "chain": "compute-chain",
-   "score": 14.3,
+   "score": 13.2,
    "label": "常态",
    "signals": {
-    "turnover": 1.9,
-    "vol": 36.0,
-    "ext200": 8.3,
-    "ret60": 11.1
+    "turnover": 1.7,
+    "vol": 31.0,
+    "ext200": 8.6,
+    "ret60": 11.6
    },
    "mcap_used": true,
    "bars": 501
